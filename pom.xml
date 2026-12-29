@@ -54,7 +54,7 @@
 
         <!-- Maven Compiler Plugin Config -->
         <org.projectlombok.version>1.18.48</org.projectlombok.version>
-        <org.mapstruct.version>1.6.3</org.mapstruct.version>
+        <org.mapstruct.version>1.7.0</org.mapstruct.version>
 
         <!-- Maven Plugin versions -->
         <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
